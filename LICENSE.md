@@ -1,4 +1,4 @@
-
+Get the ultimate MindManager for Windows tool with MindManager for Windows automatic Tool: drag-and-drop & attachments. Featuring drag-and-drop and attachments, it's the best
 
 
 
